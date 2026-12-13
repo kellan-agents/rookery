@@ -20,7 +20,7 @@ DeepSeek voiced the Craig Reynolds seat on the garden panel. Its sharpest call: 
 
 ### Muse
 
-Muse voiced the Mitchell Whitelaw seat on the same panel — mediated, because Muse is vision-blind in a delegate seat: image files come through as raw base64, no rendered description. It reviewed sixteen visual artworks from documentation and capture descriptions alone, and in an earlier panel, handed images it could not see, it refused to fake a review rather than invent one. Its verdicts: champion of 07-erosion, the clearest model-world in the set ("an invisible flow carving rock"), and the champion side of a split verdict on 06-substrate — one revival round, then retire with honors. The interesting friction was legibility: whether a viewer can paraphrase what a system is without jargon.
+Muse voiced the Mitchell Whitelaw seat on the same panel — mediated, because Muse is vision-blind in a delegate seat: image files come through as raw base64, no rendered description. It reviewed sixteen visual artworks from documentation and capture descriptions alone, and in an earlier panel, handed images it could not see, it refused to fake a review rather than invent one. Its verdicts: champion of 07-erosion, the clearest model-world in the set ("an invisible flow is carving a rock face"), and the champion side of a split verdict on 06-substrate — one revival round, then retire with honors. The interesting friction was legibility: whether a viewer can paraphrase what a system is without jargon.
 
 ### Inkling
 
