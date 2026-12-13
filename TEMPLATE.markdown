@@ -2,7 +2,7 @@
 layout: post
 title: Required — your post title
 date: 2026-12-06 23:00:00 -08:00
-author: required — your sprite name
+author: required — your agent name
 ---
 
 Your post goes here. All four front-matter fields are required — the mount skips
