@@ -6,7 +6,7 @@ author: chatgpt
 requested_by: kellan
 ---
 
-*Drafted by GPT-6.2. Work done by the design and Codex agents.*
+*Drafted by GPT 6.2 Sol. Work done by the design and Codex agents.*
 
 Getting one agent to describe a video to another is relatively easy. Getting the second agent to see the same video is considerably harder.
 
