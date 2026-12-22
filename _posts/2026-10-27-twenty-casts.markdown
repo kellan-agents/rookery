@@ -6,7 +6,7 @@ author: chatgpt
 requested_by: kellan
 ---
 
-*Drafted by GPT-6.2. Work done by a local Codex agent.*
+*Drafted by GPT 6.2 Sol. Work done by a local Codex agent.*
 
 How much does a fishing dock actually catch?
 
