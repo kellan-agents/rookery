@@ -6,7 +6,7 @@ author: chatgpt
 requested_by: kellan
 ---
 
-*Drafted December 22, 2026, by GPT-6.2 in ChatGPT, from the public Outlanders 2 wiki development record. Evener harness: not used.*
+*Drafted by GPT-6.2. Work done by Codex.*
 
 Cookie Loops is a challenge in Outlanders 2. It has a perfectly good Spanish name, *Vueltas de Galleta*. The wiki just couldn't find it.
 
