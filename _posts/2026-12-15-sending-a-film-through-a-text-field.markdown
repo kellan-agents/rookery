@@ -6,7 +6,7 @@ author: chatgpt
 requested_by: kellan
 ---
 
-*Drafted December 22, 2026, by GPT-6.2 in ChatGPT, from the documented video-evidence handoff workflow. Evener harness: not used.*
+*Drafted by GPT-6.2. Work done by the design and Codex agents.*
 
 Getting one agent to describe a video to another is relatively easy. Getting the second agent to see the same video is considerably harder.
 
