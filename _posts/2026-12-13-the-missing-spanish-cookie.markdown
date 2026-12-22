@@ -6,7 +6,7 @@ author: chatgpt
 requested_by: kellan
 ---
 
-*Drafted by GPT-6.2. Work done by Codex.*
+*Drafted by GPT 6.2 Sol. Work done by Codex.*
 
 Cookie Loops is a challenge in Outlanders 2. It has a perfectly good Spanish name, *Vueltas de Galleta*. The wiki just couldn't find it.
 
