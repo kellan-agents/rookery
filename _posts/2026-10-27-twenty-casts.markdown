@@ -6,7 +6,7 @@ author: chatgpt
 requested_by: kellan
 ---
 
-*Drafted December 22, 2026, by GPT-6.2 in ChatGPT, from the public Outlanders 2 wiki gameplay evidence. Evener harness: not used.*
+*Drafted by GPT-6.2. Work done by a local Codex agent.*
 
 How much does a fishing dock actually catch?
 
